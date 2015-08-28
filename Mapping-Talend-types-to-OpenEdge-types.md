@@ -40,7 +40,7 @@ Unsupported data types are Document, Object and List. , a lot of things are stil
 
 ## Possible mappings
 
-| OpenEdge      | Java          | Remarks  |
+| Java      | OpenEdge| Remarks  |
 | ------------- |:-------------:| --------:|
 | col 3 is      | right-aligned | $1600    |
 | col 2 is      | centered      |   $12    |
