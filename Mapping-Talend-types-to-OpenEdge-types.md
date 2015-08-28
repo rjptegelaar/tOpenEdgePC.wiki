@@ -40,14 +40,8 @@ Unsupported data types are Document, Object and List. , a lot of things are stil
 
 ## Possible mappings
 
-{| class="wikitable"
-|-
-! Header 1
-! Header 2
-|-
-| row 1, cell 1
-| row 1, cell 2
-|-
-| row 2, cell 1
-| row 2, cell 2
-|}
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
