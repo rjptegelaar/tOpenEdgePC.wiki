@@ -42,6 +42,6 @@ Unsupported data types are Document, Object and List. , a lot of things are stil
 
 | Java      | OpenEdge| Remarks  |
 | ------------- |:-------------:| --------:|
-| col 3 is      | right-aligned | $1600    |
-| col 2 is      | centered      |   $12    |
-| zebra stripes | are neat      |    $1    |
+| Date      | DATE | none    |
+| Date      | DATETIME|  none    |
+| DATE | DATETIME-TZ      |   none    |
