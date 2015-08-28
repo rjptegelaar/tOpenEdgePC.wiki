@@ -40,4 +40,14 @@ Unsupported data types are Document, Object and List. , a lot of things are stil
 
 ## Possible mappings
 
-
+{| class="wikitable"
+|-
+! Header 1
+! Header 2
+|-
+| row 1, cell 1
+| row 1, cell 2
+|-
+| row 2, cell 1
+| row 2, cell 2
+|}
