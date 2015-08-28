@@ -44,4 +44,16 @@ Unsupported data types are Document, Object and List. , a lot of things are stil
 | ------------- |:-------------:| --------:|
 | Date      | DATE | none    |
 | Date      | DATETIME|  none    |
-| DATE | DATETIME-TZ      |   none    |
+| Date      | DATETIME-TZ      |   none    |
+| String| CHARACTER      |   none    |
+| String| LONGCHAR|   none    |
+| Long| INT64|   none    |
+| Byte| INTEGER|   be careful, will not always fit|
+| Integer| INTEGER|   none    |
+| Short| INTEGER|    be careful, will not always fit|
+| Double| DECIMAL| none  |
+| Float| DECIMAL|    none  |
+| Bigdecimal| DECIMAL|    none|
+| Boolean| LOGICAL|    none|
+| byte[]| MEMPTR|    none|
+| Character| CHARACTER      |    none|
