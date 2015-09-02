@@ -9,5 +9,9 @@ The only OpenEdge version I have access to be OpenEdge 11.0, so I will explain t
  * common.jar
  * commonj.sdo.jar
  * ecore.jar
-
+ * ecore.change.jar
+ * ecore.xmi.jar
+ * ecore.sdo.jar
+ * ecore.resources.jar
+ * o4glrt.jar
 
