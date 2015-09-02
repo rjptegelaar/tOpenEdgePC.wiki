@@ -12,6 +12,7 @@ Descriptions are good, but examples are better, so let’s create a sample job a
 6. Drag a tFixedFlowInput component onto the canvas.
 7. Edit the schema, add a Column with the name 'name' and the type String. So far, it should look something like [this](https://github.com/rjptegelaar/tOpenEdgePC/blob/master/screens/step1.jpg).
 8. Now add a tOpenEdgePC component and a tLogRow component. Connect the tFixedFlowInput to the tOpenEdgePC component and the tOpenEdgePC component to the tLogRow component.
-9. Propogate the 'name' Column to the other components and add a Column called 'message' to the output schema of the tOpenEdgePC step and propogate the schema. The schema should now look something like 
-
-
+9. Propagate the 'name' Column to the other components and add a Column called 'message' to the output schema of the tOpenEdgePC step and propagate the schema. The schema should now look something like [this](https://github.com/rjptegelaar/tOpenEdgePC/blob/master/screens/step2.jpg).
+10. No let's configure the tOpenEdgePC component. All the connection properties are already correct, all we need to do is to specify the procedure arguments. Add two arguments, first 'name' as input, then 'message' as output. Choose CHARACTER as data type. The result should look something like this.
+11. You will notice there is still a red cross over the component. We need to configure one more thing in the advanced properties tab. We need to add the jars mentioned in the chapter.
+12. Now you are ready to run the job, the end result should look something like this.
