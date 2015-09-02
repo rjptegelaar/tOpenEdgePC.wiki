@@ -2,6 +2,8 @@ Welcome to the tOpenEdgePC wiki!
 
 First let's get the legal stuff out of the way.
 
+I released this under a [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0). Click the link for the details.
+
 tOpenEdgePC is not supported, endorsed by or affiliated with Progress Software in any way. Do not contact Progress Software with questions or remarks. Instead open an issue in the issue tracker.
 
 "OpenEdge" is a trademark of Progress Software.
