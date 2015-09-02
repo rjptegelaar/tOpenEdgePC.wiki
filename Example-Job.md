@@ -11,5 +11,7 @@ Descriptions are good, but examples are better, so let’s create a sample job a
 5. Create a job called OpenEdgeJob.
 6. Drag a tFixedFlowInput component onto the canvas.
 7. Edit the schema, add a Column with the name 'name' and the type String. So far, it should look something like [this](https://github.com/rjptegelaar/tOpenEdgePC/blob/master/screens/step1.jpg).
+8. Now add a tOpenEdgePC component and a tLogRow component. Connect the tFixedFlowInput to the tOpenEdgePC component and the tOpenEdgePC component to the tLogRow component.
+9. Propogate the 'name' Column to the other components and add a Column called 'message' to the output schema of the tOpenEdgePC step and propogate the schema. The schema should now look something like 
 
 
