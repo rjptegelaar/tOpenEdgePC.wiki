@@ -1,6 +1,11 @@
 Welcome to the tOpenEdgePC wiki!
 
-tOpenEdgePC is not supported, endorsed by or affiliated with Progress Software in any way. Do not contact Progress 
-Software with questions or remarks. Instead open an issue in the issue tracker.
+First let's get the legal stuff out of the way.
+
+tOpenEdgePC is not supported, endorsed by or affiliated with Progress Software in any way. Do not contact Progress Software with questions or remarks. Instead open an issue in the issue tracker.
 
 "OpenEdge" is a trademark of Progress Software.
+
+The same goes for Progaia, tOpenEdgePC is not supported, endorsed by or affiliated with Progaia in any way. Do not contact Progaia with questions or remarks. Instead open an issue in the issue tracker.
+
+Now that that's done. Welcome to the wiki page for the tOpenEdgePC component. In this wiki the basic usage of the component is explained. If you have any questions or problems, just open an issue.
