@@ -19,5 +19,6 @@ I usually just add them all. Better safe than sorry.
  * The component only works if you have at least one input parameter and one output parameter.
  * The parameters are mapped by the order they are declared in the OpenEdge procedure, not the name of the parameter. So always make sure the order is correct. For mapping types see the 'Mapping Talend types to OpenEdge types' page.
  * All columns that you want to use in the mapping must be in the output side of the Talend schema. If there not on the output side, they will not show up as an option.
+ * If you want to use the same Column for input and output, use input-output modus. Just adding the same one as input and output, doesn't work.
 6. Build your job!
 
