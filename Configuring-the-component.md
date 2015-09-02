@@ -8,7 +8,8 @@ The only OpenEdge version I have access to be OpenEdge 11.0, so I will explain t
 4. Add the OpenEdge libraries. For the component to work, you need to add several jar files from your OpenEdge installation. These are not packaged with the component because they are obviously property of Progress Software and you can't just redistribute them. But if you have OpenEdge installed on your machine, they can be added easily. The jar files are located in your Progress installation directory under the java directory and the java/ext directory. These are the ones I used, maybe not all of them are necessary, just create an issue if you get it to work with less, or if you needed more.
 This one you will always need:
  * o4glrt.jar
-These you need in some cases:
+
+These I have needed in some cases:
  * common.jar
  * commonj.sdo.jar
  * ecore.jar
