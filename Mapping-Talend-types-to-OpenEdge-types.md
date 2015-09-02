@@ -36,7 +36,7 @@ Not all Talend datatypes are supported. Supported types are:
 * Boolean
 * Character
 
-Unsupported data types are Document, Object and List. , a lot of things are still possible, just create an issue if you want something.
+Unsupported data types are Document, Object and List. A lot of things are still possible, just create an issue if you want something, and will add it if possible. Or add it yourself and I will merge it in the next release.
 
 ## Possible mappings
 
