@@ -14,4 +14,5 @@ The only OpenEdge version I have access to be OpenEdge 11.0, so I will explain t
  * ecore.sdo.jar
  * ecore.resources.jar
  * o4glrt.jar
-
+5. Everything is in place to connect to the appserver. Now you just need to point to the correct procedure and specify the input and output parameters. Here are a few things you need to know:
+ * The component only works if you have at least one input paramater and one output parameter. 
