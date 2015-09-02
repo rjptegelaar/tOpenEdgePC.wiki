@@ -10,6 +10,6 @@ Descriptions are good, but examples are better, so let’s create a sample job a
 4. Open the Talend Open Studio.
 5. Create a job called OpenEdgeJob.
 6. Drag a tFixedFlowInput component onto the canvas.
-7. Edit the schema, add a Column with the name 'name' and the type String. So far, it should look something like this.
+7. Edit the schema, add a Column with the name 'name' and the type String. So far, it should look something like [this](https://github.com/rjptegelaar/tOpenEdgePC/blob/master/screens/step1.jpg).
 
 
