@@ -16,5 +16,5 @@ The only OpenEdge version I have access to be OpenEdge 11.0, so I will explain t
  * o4glrt.jar
 5. Everything is in place to connect to the appserver. Now you just need to point to the correct procedure and specify the input and output parameters. Here are a few things you need to know:
  * The component only works if you have at least one input paramater and one output parameter.
- * The parameters are mapped by the order they are declared in the OpenEdge procedure, not the name of the parameter. So always make sure the order is correct.
- * 
+ * The parameters are mapped by the order they are declared in the OpenEdge procedure, not the name of the parameter. So always make sure the order is correct. For mapping types see the 'Mapping Talend types to OpenEdge types' page.
+ * All columns that you want to use in the mapping must be in the output side of the Talend schema. If there not on the output side, they will not show up as an option.
