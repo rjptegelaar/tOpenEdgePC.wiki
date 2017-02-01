@@ -14,7 +14,7 @@ The only OpenEdge version I have access to be OpenEdge 11.0, so I will explain t
  * ecore.xmi.jar
  * ecore.sdo.jar
  * ecore.resources.jar<br/>
-I usually just add them all. Better safe than sorry.
+I usually just add them all. Better safe than sorry (in the later versions of Talend, you will be prompted for the o4glrt.jar, just point to the same .jar file and it will work fine.).
 5. Everything is in place to connect to the appserver. Now you just need to point to the correct procedure and specify the input and output parameters. Here are a few things you need to know:
  * The component only works if you have at least one input parameter and one output parameter.
  * The parameters are mapped by the order they are declared in the OpenEdge procedure, not the name of the parameter. So always make sure the order is correct. For mapping types see the 'Mapping Talend types to OpenEdge types' page.
